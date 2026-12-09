@@ -1,20 +1,20 @@
 {
-  "name": "krira_augment_sdk",
-  "package": "krira-augment-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة krira_augment_sdk — مكتبة krira_augment للغة APL للغة APL",
-  "description": "مكتبة krira_augment للغة APL. كلمات عربية للغة APL تلف حزمة krira_augment.",
-  "entry": "krira_augment_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "krira-augment-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "krira_augment_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-krira_augment_sdk"
+ "name": "krira_augment_sdk",
+ "package": "krira-augment-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة krira_augment_sdk للغة APL",
+ "description": "مكتبة krira_augment للغة APL. كلمات عربية للغة APL تلف حزمة krira_augment.",
+ "entry": "krira_augment_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "krira-augment-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "krira_augment_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-krira_augment_sdk"
 }
