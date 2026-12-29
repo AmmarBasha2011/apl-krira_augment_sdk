@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة krira_augment_sdk للغة APL
 
 مكتبة krira_augment للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `krira_augment`.
